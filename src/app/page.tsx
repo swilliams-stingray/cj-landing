@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { SocialIcons } from "@/components/SocialIcons";
 import { RotatingWords } from "@/components/RotatingWords";
 
@@ -104,6 +105,14 @@ export default function HoldingPage() {
           <p className="text-center text-xs uppercase tracking-[0.1em] text-text-secondary">
             &copy; 2026 The Caymanian Journal. All rights reserved.
           </p>
+
+          {/* Recruitment Policy */}
+          <Link
+            href="/recruitment-policy"
+            className="text-xs font-medium uppercase tracking-[0.1em] text-accent-navy underline decoration-accent-navy/40 decoration-1 underline-offset-4 transition-colors hover:decoration-accent-navy"
+          >
+            Recruitment
+          </Link>
         </div>
       </footer>
     </div>
